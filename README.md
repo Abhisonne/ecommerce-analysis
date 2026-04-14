@@ -39,6 +39,10 @@ This project analyzes a real-world Brazilian e-commerce dataset to uncover insig
 * 💳 Payment Method Distribution
 * 👤 Customer Behavior Insights (Orders per Customer, Retention)
 
+![Dashboard Page 1](dashboard_page1.png)
+
+![Dashboard Page 2](dashboard_page2.png)
+
 ---
 
 ## 🔍 Key Insights
